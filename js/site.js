@@ -105,7 +105,7 @@
     '<div class="street" data-street="night" aria-hidden="true"></div>' +
     '<div class="site-footer__body"><div class="wrap site-footer__in"><div class="site-footer__top">' +
     '<div class="site-footer__brand"><span class="wordmark" role="img" aria-label="Pastel">' + WORDMARK + "</span>" +
-    "<p>Websites, brand and marketing for apartment communities and residential developments.</p></div>" +
+    "<p>Websites, branding and marketing for apartment communities and residential developments.</p></div>" +
     "<div><h3>Studio</h3><ul>" + FOOT_LINKS.map(function (l) { return '<li><a href="' + l[0] + '">' + l[1] + "</a></li>"; }).join("") + "</ul></div>" +
     "<div><h3>Services</h3><ul>" + OFFER.map(function (o) { return '<li><a href="index.html#services">' + o + "</a></li>"; }).join("") + "</ul></div>" +
     '<div><h3>Contact</h3><ul><li class="ph">[email address]</li><li class="ph">[phone number]</li><li class="ph">[city, state]</li></ul></div>' +
